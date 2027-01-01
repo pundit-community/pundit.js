@@ -68,7 +68,7 @@
     "size-limit": "^12.1.0",
     "typedoc": "^0.28.20",
     "typescript": "^6.0.3",
-    "unplugin-dts": "1.0.2",
+    "unplugin-dts": "1.1.2",
     "vite": "^8.2.1",
     "vitest": "^5.0.3"
   },
